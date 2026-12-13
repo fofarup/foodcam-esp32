@@ -1,0 +1,25 @@
+# 功能配置菜单：集中设置 Wi-Fi 与 DeepSeek 官方 API 鉴权、模型和接口地址。
+menu "Food recognition settings"
+config FOOD_WIFI_SSID
+    string "2.4 GHz Wi-Fi SSID"
+    default ""
+config FOOD_WIFI_PASSWORD
+    string "Wi-Fi password"
+    default ""
+config FOOD_API_KEY
+    string "DeepSeek API key (stored in firmware)"
+    default ""
+config FOOD_MODEL
+    string "DeepSeek vision model ID"
+    default "deepseek-flash"
+config FOOD_API_URL
+    string "DeepSeek HTTPS chat completions URL"
+    default "https://api.deepseek.com/chat/completions"
+config FOOD_RGB_GPIO
+    int "On-board WS2812 RGB GPIO"
+    range 0 48
+    default 48
+    help
+        Freenove reference boards use GPIO48 for one WS2812 RGB LED (GRB).
+        Verify compatible-board wiring before changing this pin.
+endmenu

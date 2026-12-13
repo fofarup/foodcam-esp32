@@ -1,0 +1,5 @@
+# bsp 外部依赖清单：固定相机与 RGB 灯驱动版本，限定兼容的 ESP-IDF 系列。
+dependencies:
+  idf: ">=5.4,<5.5"
+  espressif/esp32-camera: "2.1.3"
+  espressif/led_strip: "3.1.1"

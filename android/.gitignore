@@ -1,0 +1,9 @@
+# 安卓构建缓存、本机工具与配置不提交。
+.gradle/
+.tooling/
+**/build/
+local.properties
+*.log
+*.jks
+*.keystore
+__pycache__/

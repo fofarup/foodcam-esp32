@@ -1,0 +1,7 @@
+build*/
+managed_components/
+sdkconfig
+sdkconfig.old
+sdkconfig.before-food
+sdkconfig.private
+*.log
